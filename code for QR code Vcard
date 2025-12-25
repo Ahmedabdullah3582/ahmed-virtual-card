@@ -1,0 +1,21 @@
+
+------------------------------- Run on google collab -----------------
+!pip install qrcode[pil]
+
+import qrcode
+
+vcard_data = """BEGIN:VCARD
+VERSION:3.0
+N:Abdullah;Ahmed;;;
+FN:Ahmed Abdullah
+TITLE:Technology & Business Consultant
+TEL;TYPE=CELL:+923102882233
+EMAIL:Ahmed.abdullah3582@gmail.com
+URL:https://www.linkedin.com/in/ahmed-abdullah-40b734283/
+END:VCARD"""
+
+qr = qrcode.make(vcard_data)
+qr.save("ahmed_vcard_qr.png")
+
+qr
+
